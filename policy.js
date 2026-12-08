@@ -16,16 +16,16 @@ window.GT = window.GT || {};
   'use strict';
 
   GT.policy = {
-    updated: '2 November 2026',
+    updated: '8 December 2026',
     publisher: 'Byrdworks',
     email: 'support.byrdworks@gmail.com',
     sections: [
       {
         title: 'The short version',
         paragraphs: [
-          'Everything you log in Gym Scribe stays on your iPhone. There are no accounts, servers, ' +
-          'analytics, advertising or tracking, so we never receive your workouts, your body weight or ' +
-          'anything else you enter.'
+          'Everything you log in Gym Scribe stays on your iPhone, and in your own iCloud if you switch on ' +
+          'the iCloud copy. There are no accounts, servers, analytics, advertising or tracking, so we never ' +
+          'receive your workouts, your body weight or anything else you enter.'
         ]
       },
       {
@@ -41,8 +41,21 @@ window.GT = window.GT || {};
       {
         title: 'What we collect',
         paragraphs: [
-          'Nothing. The app doesn’t connect to the internet, doesn’t use third-party analytics or ' +
+          'Nothing. The app connects to the internet only to keep the iCloud copy, if you switch it on, ' +
+          'and that goes to your own iCloud, not to us. It doesn’t use third-party analytics or ' +
           'crash-reporting services, and doesn’t show ads.'
+        ]
+      },
+      {
+        title: 'The iCloud copy',
+        paragraphs: [
+          'The iCloud copy is off unless you switch it on, in Settings › Data or at the end of the setup. ' +
+          'Then Gym Scribe keeps a copy of all of its data — the same things a backup file holds — in the ' +
+          'private storage Apple gives the app in your iCloud account, so it can be brought back if you ' +
+          'delete the app or move to a new phone. It is stored by Apple under your Apple account; we can’t ' +
+          'see it or reach it.',
+          'iCloud keeps the latest copy and, at most, one earlier copy set aside. Switching the copy off ' +
+          'leaves them in your iCloud; Settings › Data › Delete the iCloud copy removes them.'
         ]
       },
       {
@@ -85,6 +98,15 @@ window.GT = window.GT || {};
         ]
       },
       {
+        title: 'Workouts from another app',
+        paragraphs: [
+          'When you choose a file exported from Strong or Hevy, Gym Scribe reads it on your iPhone and adds ' +
+          'the workouts you confirm to your history. The file is not uploaded or kept. If a file will not read, ' +
+          'you can email it to us: Mail opens with the file attached, and nothing is sent unless you send it. ' +
+          'We use a file sent this way only to answer you and to get the import reading it.'
+        ]
+      },
+      {
         title: 'Sharing',
         paragraphs: [
           'Sharing an exercise or a routine makes a link with it written inside the link itself, after the “#”, ' +
@@ -105,7 +127,8 @@ window.GT = window.GT || {};
         paragraphs: [
           'Settings › Data › Erase all data removes all of your data from the app, including its backup ' +
           'copies on your iPhone. Deleting the app does the same. Backups you exported, and your ' +
-          'iPhone’s own backups, are not affected. Workouts you saved to Apple Health stay there until you ' +
+          'iPhone’s own backups, are not affected, and neither is the iCloud copy, which Settings › Data › ' +
+          'Delete the iCloud copy removes. Workouts you saved to Apple Health stay there until you ' +
           'delete them in the Health app.'
         ]
       },
@@ -113,7 +136,8 @@ window.GT = window.GT || {};
         title: 'Health information',
         paragraphs: [
           'Body weight and training history are personal. They’re never sold, shared, or used for ' +
-          'advertising — they never leave your phone to begin with. Gym Scribe is not a medical device, ' +
+          'advertising — they never leave your phone to begin with, except into your own iCloud if you ' +
+          'switch on the iCloud copy. Gym Scribe is not a medical device, ' +
           'and its next-weight suggestions and calorie estimates are not medical advice.'
         ]
       },
