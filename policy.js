@@ -16,7 +16,7 @@ window.GT = window.GT || {};
   'use strict';
 
   GT.policy = {
-    updated: '8 December 2026',
+    updated: 'December 24, 2026',
     publisher: 'Byrdworks',
     email: 'support.byrdworks@gmail.com',
     sections: [
@@ -55,21 +55,21 @@ window.GT = window.GT || {};
           'delete the app or move to a new phone. It is stored by Apple under your Apple account; we can’t ' +
           'see it or reach it.',
           'iCloud keeps the latest copy and, at most, one earlier copy set aside. Switching the copy off ' +
-          'leaves them in your iCloud; Settings › Data › Delete the iCloud copy removes them.'
+          'leaves them in your iCloud; Settings › Data › Delete copy removes them.'
         ]
       },
       {
         title: 'Notifications',
         paragraphs: [
-          'The rest timer’s notification is scheduled on your iPhone and names the exercise you’re ' +
-          'resting from. It can appear on your lock screen; the Notifications section of the iPhone ' +
+          'The rest timer’s notification, and the one for a hold you count down, are scheduled on your iPhone ' +
+          'and name the exercise. They can appear on your lock screen; the Notifications section of the iPhone ' +
           'Settings app lets you hide previews.'
         ]
       },
       {
         title: 'Apple Health',
         paragraphs: [
-          'Apple Health is off unless you switch it on in Settings › Preferences. Then Gym Scribe saves ' +
+          'Apple Health is off unless you switch it on in Settings › Apple Health. Then Gym Scribe saves ' +
           'each finished workout to the Health app on your iPhone — its type, when it started and ended, ' +
           'and, unless you turn it off, an estimate of the calories burned, worked out from your latest ' +
           'body weight. It never reads anything from Health.',
@@ -128,7 +128,7 @@ window.GT = window.GT || {};
           'Settings › Data › Erase all data removes all of your data from the app, including its backup ' +
           'copies on your iPhone. Deleting the app does the same. Backups you exported, and your ' +
           'iPhone’s own backups, are not affected, and neither is the iCloud copy, which Settings › Data › ' +
-          'Delete the iCloud copy removes. Workouts you saved to Apple Health stay there until you ' +
+          'Delete copy removes. Workouts you saved to Apple Health stay there until you ' +
           'delete them in the Health app.'
         ]
       },
